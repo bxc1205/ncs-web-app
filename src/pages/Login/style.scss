@@ -1,0 +1,25 @@
+.welcome_login_gird {
+//    height: 96vh;
+    border-radius: 10px;
+    background: linear-gradient(315.09deg, #0872AA 41.92%, rgba(8, 110, 165, 0.765625) 71.23%, #1BCAF0 106.92%);
+}
+
+.line-parent {
+    // width: 460px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 50px;
+    font-size: var(--font-size-xs);
+}
+
+.line_or_borders {
+    flex: 1;
+    border-top: 1px solid var(--blue-200);
+    height: 1px;
+}
+
+.css-1o9s3wi-MuiInputBase-input-MuiOutlinedInput-input {
+    margin-left: 10px
+}

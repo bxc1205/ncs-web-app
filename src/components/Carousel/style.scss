@@ -1,0 +1,63 @@
+.carousel {
+    // position: relative;
+}
+
+.slides {
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+}
+
+.slide {
+    flex-shrink: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    // height: 400px;
+    // background-size: cover;
+    background-position: center;
+    transition: all 10s ease-out;
+}
+
+.slide.active {
+    transform: translateX(0);
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.dot {
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #ffffff;
+    width: 40px;
+    border-radius: 5px !important;
+}
+
+
+
+
+.active-line {
+    position: absolute;
+    height: 2px;
+    background-color: #333;
+    /* Adjust the active line color as per your preference */
+    width: 10px;
+    /* Adjust the width of the active line */
+    bottom: -5px;
+    transition: left 0.5s ease;
+    left: calc((100% / 3) * var(--active-index));
+    /* Adjust the number of slides as per your requirement */
+}

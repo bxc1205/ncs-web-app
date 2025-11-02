@@ -1,0 +1,28 @@
+@import 'grid';
+
+.card_model_group {
+    gap: var(--gap-13xl);
+    text-align: center;
+    font-size: var(--manrope-13px-semibold-size);
+    align-self: stretch;
+    border-radius: 0px; //var(--br-3xs);
+    background-color: var(--blue-0);
+    flex-direction: column;
+    position: relative;
+    border-bottom: 5px solid #43F745;
+}
+
+.card {
+    gap: var(--gap-13xl);
+    text-align: center;
+    font-size: var(--manrope-13px-semibold-size);
+    align-self: stretch;
+    border-radius: 0px; //var(--br-3xs);
+    background-color: var(--blue-0);
+    flex-direction: column;
+    position: relative;
+    border-bottom: 5px solid #1976d24d;
+}
+
+
+

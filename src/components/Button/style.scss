@@ -1,0 +1,13 @@
+  .buttonClass {
+    border-radius: 10px;
+    // width: "100px",
+    font-size: 14px;
+    font-family: Manrope;
+    font-weight: semi-bold;
+    color: white; // Specify the desired text color for the Save button
+    background: #0A87CA; // Specify the desired background color for the Save button
+    border: 1px solid #DAE7F3; // Specify the desired background color for the Cancel button
+    hover: {
+      border: 1px solid #DAE7F3; // Specify the desired border properties for hover
+    }
+  }
